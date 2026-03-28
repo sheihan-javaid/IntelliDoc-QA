@@ -222,8 +222,6 @@ Every answer is structured into **3 clear sections**:
 
 <div align="center">
 
-Made with ❤️ by **Sheihan Javaid**
-
 *If you find this useful, consider giving it a ⭐ on GitHub!*
 
 </div>
